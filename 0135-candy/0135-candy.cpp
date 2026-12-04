@@ -1,33 +1,27 @@
 class Solution {
 public:
     int candy(vector<int>& ratings) {
-        vector<int> left;
-        int sum=0;
+        int sum=1;
         int n=ratings.size();
-        left.push_back(1);
-        int temp=1;
-        for(int i=1;i<n;i++){
-            if(ratings[i]>ratings[i-1]){
-                left.push_back(temp+1);
-                temp++;
+        int i=1;
+        while(i<n){
+            if(ratings[i]==ratings[i-1]){
+                sum+=1,i++;
+                continue;
             }
-            else{
-                left.push_back(1);
-                temp=1;
+            int peak=1;
+            while(i<n && ratings[i]>ratings[i-1]){
+                peak++;
+                sum+=peak;
+                i++;
             }
-
-        }
-        sum+=max(left[n-1],1);
-        temp=1;
-        for(int i=n-2;i>=0;i--){
-            if(ratings[i]>ratings[i+1]){
-                sum+=max(left[i],temp+1);
-                temp++;
+            int down=1;
+            while(i<n && ratings[i]<ratings[i-1]){
+                sum+=down;
+                down++;
+                i++;
             }
-            else{
-                sum+=max(left[i],1);
-                temp=1;
-            }
+            if(down>peak) sum+=(down-peak);
         }
         return sum;
     }
