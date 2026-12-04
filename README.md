@@ -80,6 +80,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Shashwat-006/DSA/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Shashwat-006/DSA/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -145,6 +146,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shashwat-006/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shashwat-006/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
