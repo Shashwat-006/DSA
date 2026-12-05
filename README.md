@@ -108,6 +108,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shashwat-006/DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Shashwat-006/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +147,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Shashwat-006/DSA/tree/main/1358-number-of-substrings-containing-all-three-characters/) | Medium |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shashwat-006/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -393,4 +395,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0678-valid-parenthesis-string](https://github.com/Shashwat-006/DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 <!---LeetCode Topics End-->
