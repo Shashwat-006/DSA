@@ -71,6 +71,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shashwat-006/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shashwat-006/DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Shashwat-006/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Shashwat-006/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Shashwat-006/DSA/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -374,6 +375,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1004-max-consecutive-ones-iii](https://github.com/Shashwat-006/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Shashwat-006/DSA/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+| [2256-minimum-average-difference](https://github.com/Shashwat-006/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Shashwat-006/DSA/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
