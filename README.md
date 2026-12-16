@@ -87,6 +87,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/Shashwat-006/DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0055-jump-game](https://github.com/Shashwat-006/DSA/tree/main/0055-jump-game/) | Medium |
+| [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Shashwat-006/DSA/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/Shashwat-006/DSA/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/Shashwat-006/DSA/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -384,6 +385,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -401,4 +403,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 <!---LeetCode Topics End-->
