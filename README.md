@@ -53,6 +53,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [0042-trapping-rain-water](https://github.com/Shashwat-006/DSA/tree/main/0042-trapping-rain-water/) | Hard |
 | [0055-jump-game](https://github.com/Shashwat-006/DSA/tree/main/0055-jump-game/) | Medium |
 | [0057-insert-interval](https://github.com/Shashwat-006/DSA/tree/main/0057-insert-interval/) | Medium |
+| [0066-plus-one](https://github.com/Shashwat-006/DSA/tree/main/0066-plus-one/) | Easy |
 | [0084-largest-rectangle-in-histogram](https://github.com/Shashwat-006/DSA/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Shashwat-006/DSA/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Shashwat-006/DSA/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
@@ -389,6 +390,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0066-plus-one](https://github.com/Shashwat-006/DSA/tree/main/0066-plus-one/) | Easy |
 | [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Counting
