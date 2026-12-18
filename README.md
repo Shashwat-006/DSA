@@ -146,6 +146,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Shashwat-006/DSA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shashwat-006/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Shashwat-006/DSA/tree/main/0076-minimum-window-substring/) | Hard |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Shashwat-006/DSA/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0402-remove-k-digits](https://github.com/Shashwat-006/DSA/tree/main/0402-remove-k-digits/) | Medium |
@@ -346,6 +347,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0222-count-complete-tree-nodes](https://github.com/Shashwat-006/DSA/tree/main/0222-count-complete-tree-nodes/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
@@ -391,6 +393,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/Shashwat-006/DSA/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Counting
@@ -408,6 +411,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
