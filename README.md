@@ -73,6 +73,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shashwat-006/DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shashwat-006/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Shashwat-006/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Shashwat-006/DSA/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Shashwat-006/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Shashwat-006/DSA/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Shashwat-006/DSA/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -158,6 +159,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shashwat-006/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shashwat-006/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2255-count-prefixes-of-a-given-string](https://github.com/Shashwat-006/DSA/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
