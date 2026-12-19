@@ -73,6 +73,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shashwat-006/DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shashwat-006/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Shashwat-006/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Shashwat-006/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Shashwat-006/DSA/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [2256-minimum-average-difference](https://github.com/Shashwat-006/DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [2406-divide-intervals-into-minimum-number-of-groups](https://github.com/Shashwat-006/DSA/tree/main/2406-divide-intervals-into-minimum-number-of-groups/) | Medium |
@@ -159,6 +160,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Shashwat-006/DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shashwat-006/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Shashwat-006/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Shashwat-006/DSA/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -427,6 +429,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shashwat-006/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [2185-counting-words-with-a-given-prefix](https://github.com/Shashwat-006/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 ## Z Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
