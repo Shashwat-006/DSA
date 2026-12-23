@@ -5,7 +5,8 @@ public:
         int ans=0;
 
         for(int i=n-1;i>=0;i--){
-            ans+=(columnTitle[i]-'A'+1)*pow(26,n-i-1);
+            int temp=pow(26,n-i-1);
+            ans+=(columnTitle[i]-'A'+1)*temp;
         }
         return ans;
     }
