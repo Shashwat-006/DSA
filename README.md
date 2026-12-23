@@ -153,6 +153,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shashwat-006/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0076-minimum-window-substring](https://github.com/Shashwat-006/DSA/tree/main/0076-minimum-window-substring/) | Hard |
+| [0171-excel-sheet-column-number](https://github.com/Shashwat-006/DSA/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Shashwat-006/DSA/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0402-remove-k-digits](https://github.com/Shashwat-006/DSA/tree/main/0402-remove-k-digits/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/Shashwat-006/DSA/tree/main/0424-longest-repeating-character-replacement/) | Medium |
@@ -408,6 +409,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [0066-plus-one](https://github.com/Shashwat-006/DSA/tree/main/0066-plus-one/) | Easy |
 | [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
+| [0171-excel-sheet-column-number](https://github.com/Shashwat-006/DSA/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
