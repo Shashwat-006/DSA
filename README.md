@@ -410,6 +410,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
 | [0070-climbing-stairs](https://github.com/Shashwat-006/DSA/tree/main/0070-climbing-stairs/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Shashwat-006/DSA/tree/main/0171-excel-sheet-column-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/Shashwat-006/DSA/tree/main/0319-bulb-switcher/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shashwat-006/DSA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -449,4 +450,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Shashwat-006/DSA/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/Shashwat-006/DSA/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
