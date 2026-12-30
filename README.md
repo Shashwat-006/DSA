@@ -120,6 +120,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Shashwat-006/DSA/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/Shashwat-006/DSA/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/Shashwat-006/DSA/tree/main/2104-sum-of-subarray-ranges/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Shashwat-006/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
@@ -166,6 +167,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shashwat-006/DSA/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2185-counting-words-with-a-given-prefix](https://github.com/Shashwat-006/DSA/tree/main/2185-counting-words-with-a-given-prefix/) | Easy |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Shashwat-006/DSA/tree/main/2255-count-prefixes-of-a-given-string/) | Easy |
+| [2390-removing-stars-from-a-string](https://github.com/Shashwat-006/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shashwat-006/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
@@ -432,6 +434,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/Shashwat-006/DSA/tree/main/0067-add-binary/) | Medium |
+| [2390-removing-stars-from-a-string](https://github.com/Shashwat-006/DSA/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Shashwat-006/DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
