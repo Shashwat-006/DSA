@@ -461,4 +461,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Shashwat-006/DSA/tree/main/0319-bulb-switcher/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/Shashwat-006/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
